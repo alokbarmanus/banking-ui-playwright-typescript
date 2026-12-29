@@ -1,4 +1,4 @@
-# Banking Playwright TypeScript
+# Banking UI Playwright TypeScript
 
 UI test automation suite for a Banking web application using **Playwright** and **TypeScript** with Page Object Model design pattern.
 
